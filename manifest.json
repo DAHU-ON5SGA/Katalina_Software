@@ -1,0 +1,8 @@
+{
+  "name": "Ma Première PWA",
+  "short_name": "Bonjour",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2196f3"
+}
